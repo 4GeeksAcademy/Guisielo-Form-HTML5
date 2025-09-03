@@ -1,0 +1,71 @@
+body {
+    background:black;
+}
+.contenedorprincipal
+{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin:0 auto;
+    background: white;
+    padding: 20px;
+}
+
+/*.contenedorform {
+    margin: 0px;
+    padding: 0px;
+}*/
+
+Form {
+    margin: 0px;
+    padding: 0px;
+}
+
+.fila-titulo {
+    background: whitesmoke;
+    padding: 10px;
+    border: 1px solid lightgray;
+}
+
+.fila-cuerpo {
+    padding: 10px;
+    border: 1px solid lightgray;
+}
+.fila-botones {
+    background: whitesmoke;
+    text-align: right;
+    padding: 10px;
+    border: 1px solid lightgray;
+}
+
+.row {
+    padding: 5px;
+}
+
+input[type="text"] {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+select {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+textarea {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.opciones-pago {
+   display: flex;
+   flex-direction: row;
+   justify-content: center;  /* centra horizontalmente */
+   align-items: center;      /* centra verticalmente */
+   height: 30px;
+   background: grey;
+   border-radius: 5px;
+}
